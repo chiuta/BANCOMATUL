@@ -1,0 +1,310 @@
+{
+  "id": "bancomatul",
+  "name": "BANCOMATUL",
+  "tagline": "cel mai apropiat bancomat",
+  "singular": "Bancomat",
+  "icon": "🏧",
+  "color": "#0a2a66",
+  "data": "https://chiuta.ro/vatra-date/bancomatul/",
+  "tag": "vatra-bancomatul",
+  "version": "0.6.0",
+  "fields": {
+    "amenity": "Amplasare",
+    "brand": "Rețea",
+    "operator": "Operator",
+    "cash_in": "Depunere numerar",
+    "currency:EUR": "Euro",
+    "opening_hours": "Program",
+    "wheelchair": "Acces cu scaun rulant"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "atm": "bancomat",
+    "bank": "la bancă"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "nocash": "💸 Fără numerar",
+    "broken": "⛔ Defect"
+  },
+  "bad": [
+    "nocash",
+    "broken"
+  ],
+  "filters": [
+    {
+      "id": "in",
+      "tag": "cash_in",
+      "value": "yes",
+      "label": "📥 Depunere"
+    },
+    {
+      "id": "eur",
+      "tag": "currency:EUR",
+      "value": "yes",
+      "label": "💶 Euro"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "the nearest ATM",
+      "singular": "ATM",
+      "fields": {
+        "amenity": "Location",
+        "brand": "Brand",
+        "operator": "Operator",
+        "cash_in": "Cash deposit",
+        "currency:EUR": "Euro",
+        "opening_hours": "Hours",
+        "wheelchair": "Wheelchair access"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "atm": "ATM",
+        "bank": "at a bank"
+      },
+      "reports": {
+        "ok": "✅ Working",
+        "nocash": "💸 Out of cash",
+        "broken": "⛔ Out of order"
+      },
+      "filters": {
+        "in": "📥 Deposit",
+        "eur": "💶 Euro",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "a legközelebbi bankautomata",
+      "singular": "Bankautomata",
+      "fields": {
+        "amenity": "Elhelyezés",
+        "brand": "Hálózat",
+        "operator": "Üzemeltető",
+        "cash_in": "Készpénzbefizetés",
+        "currency:EUR": "Euró",
+        "opening_hours": "Nyitvatartás",
+        "wheelchair": "Kerekesszékkel"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "atm": "bankautomata",
+        "bank": "bankfiókban"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "nocash": "💸 Nincs készpénz",
+        "broken": "⛔ Nem működik"
+      },
+      "filters": {
+        "in": "📥 Befizetés",
+        "eur": "💶 Euró",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "der nächste Geldautomat",
+      "singular": "Geldautomat",
+      "fields": {
+        "amenity": "Standort",
+        "brand": "Marke",
+        "operator": "Betreiber",
+        "cash_in": "Einzahlung",
+        "currency:EUR": "Euro",
+        "opening_hours": "Öffnungszeiten",
+        "wheelchair": "Rollstuhlzugang"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "atm": "Geldautomat",
+        "bank": "bei einer Bank"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "nocash": "💸 Kein Bargeld",
+        "broken": "⛔ Defekt"
+      },
+      "filters": {
+        "in": "📥 Einzahlung",
+        "eur": "💶 Euro",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "le distributeur le plus proche",
+      "singular": "Distributeur",
+      "fields": {
+        "amenity": "Emplacement",
+        "brand": "Enseigne",
+        "operator": "Exploitant",
+        "cash_in": "Dépôt d’espèces",
+        "currency:EUR": "Euros",
+        "opening_hours": "Horaires",
+        "wheelchair": "Accès fauteuil"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "atm": "distributeur",
+        "bank": "dans une agence"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "nocash": "💸 Plus d’espèces",
+        "broken": "⛔ En panne"
+      },
+      "filters": {
+        "in": "📥 Dépôt",
+        "eur": "💶 Euros",
+        "wc": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde scot bani?",
+      "lead": "Bancomate din România marcate în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "💸",
+          "Fără numerar?",
+          "Raportezi dintr-o apăsare un bancomat gol sau defect."
+        ],
+        [
+          "📥",
+          "Filtre",
+          "Depunere numerar, euro, acces cu scaun rulant, unde sunt marcate."
+        ]
+      ],
+      "faq": [
+        [
+          "Ce comision plătesc?",
+          "Aplicația nu știe. Întreabă banca ta și citește ecranul bancomatului."
+        ],
+        [
+          "Aplicația îmi cere date de card?",
+          "Nu. Nu introduce niciodată date de card sau PIN aici."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I get cash?",
+      "lead": "ATMs in Romania tagged in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "💸",
+          "Out of cash?",
+          "Report an empty or broken ATM with one tap."
+        ],
+        [
+          "📥",
+          "Filters",
+          "Cash deposit, euro, wheelchair access, where tagged."
+        ]
+      ],
+      "faq": [
+        [
+          "What fee will I pay?",
+          "The app does not know. Ask your bank and read the ATM screen."
+        ],
+        [
+          "Does the app ask for card data?",
+          "No. Never enter card data or a PIN here."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol vehetek ki pénzt?",
+      "lead": "Romániai bankautomaták az OpenStreetMap szerint, jelentésekkel.",
+      "cards": [
+        [
+          "💸",
+          "Nincs készpénz?",
+          "Üres vagy hibás automata egy koppintással jelezhető."
+        ],
+        [
+          "📥",
+          "Szűrők",
+          "Befizetés, euró, akadálymentesség, ahol jelölve van."
+        ]
+      ],
+      "faq": [
+        [
+          "Mennyi a díj?",
+          "Az alkalmazás nem tudja. Kérdezd a bankodat."
+        ],
+        [
+          "Kér kártyaadatot?",
+          "Nem. Soha ne írj be ide kártyaadatot vagy PIN-kódot."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo bekomme ich Bargeld?",
+      "lead": "Geldautomaten in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "💸",
+          "Kein Bargeld?",
+          "Leere oder defekte Automaten mit einem Tipp melden."
+        ],
+        [
+          "📥",
+          "Filter",
+          "Einzahlung, Euro, Rollstuhlzugang, wo eingetragen."
+        ]
+      ],
+      "faq": [
+        [
+          "Welche Gebühr fällt an?",
+          "Das weiß die App nicht. Frag deine Bank."
+        ],
+        [
+          "Fragt die App nach Kartendaten?",
+          "Nein. Gib hier nie Kartendaten oder PIN ein."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où retirer de l’argent ?",
+      "lead": "Distributeurs de Roumanie indiqués dans OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "💸",
+          "Plus d’espèces ?",
+          "Signalez un distributeur vide ou en panne."
+        ],
+        [
+          "📥",
+          "Filtres",
+          "Dépôt, euros, accès fauteuil, lorsque renseignés."
+        ]
+      ],
+      "faq": [
+        [
+          "Quels frais ?",
+          "L’application ne le sait pas. Demandez à votre banque."
+        ],
+        [
+          "Demande-t-elle ma carte ?",
+          "Non. Ne saisissez jamais ici vos données de carte ou votre code."
+        ]
+      ]
+    }
+  }
+}
