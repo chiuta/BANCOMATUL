@@ -1,0 +1,56 @@
+{
+ "tagline": "eñ yaqın bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Yerleşüv",
+  "brand": "Ağ",
+  "operator": "İşletici",
+  "cash_in": "Para yatırmaq",
+  "currency:EUR": "Evro",
+  "opening_hours": "İş saatları",
+  "wheelchair": "Tegerekli kürsünen irişim"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "nocash": "💸 Para yoq",
+  "broken": "⛔ Çalışmay"
+ },
+ "landing": {
+  "headline": "Qayda nağd para alıp olam?",
+  "lead": "Romaniyada OpenStreetMap'te belgilengen bankomatlar ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "💸",
+    "Para yoqmı?",
+    "Boş yaki bozuq bankomatnı bir basuvnen bildir."
+   ],
+   [
+    "📥",
+    "Süzgüçler",
+    "Para yatırmaq, evro, tegerekli kürsünen irişim, belgilengen yerde."
+   ]
+  ],
+  "faq": [
+   [
+    "Ne qadar komissiya tölerim?",
+    "Programma bilmey. Bankañdan sora ve bankomat ekranını oqu."
+   ],
+   [
+    "Programma kart malümatını soraymı?",
+    "Yoq. Bu yerge iç bir vaqıt kart malümatını yaki PIN kodnı yazma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "atm": "bankomat",
+  "bank": "bankada"
+ },
+ "filters": {
+  "in": "📥 Yatırmaq",
+  "eur": "💶 Evro",
+  "wc": "♿ İrişimli"
+ }
+}

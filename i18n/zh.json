@@ -1,0 +1,56 @@
+{
+ "tagline": "最近的取款机",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "位置",
+  "brand": "品牌",
+  "operator": "运营方",
+  "cash_in": "现金存款",
+  "currency:EUR": "欧元",
+  "opening_hours": "开放时间",
+  "wheelchair": "轮椅通行"
+ },
+ "reports": {
+  "ok": "✅ 正常",
+  "nocash": "💸 没现金",
+  "broken": "⛔ 故障"
+ },
+ "landing": {
+  "headline": "哪里可以取现金？",
+  "lead": "OpenStreetMap 中标注的罗马尼亚 ATM，附用户报告。",
+  "cards": [
+   [
+    "💸",
+    "没现金了？",
+    "一键报告没钱或故障的 ATM。"
+   ],
+   [
+    "📥",
+    "筛选",
+    "现金存款、欧元、轮椅通行（以标注为准）。"
+   ]
+  ],
+  "faq": [
+   [
+    "手续费是多少？",
+    "应用不知道。请咨询您的银行并阅读 ATM 屏幕提示。"
+   ],
+   [
+    "应用会要求银行卡信息吗？",
+    "不会。切勿在此输入银行卡信息或 PIN 码。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "atm": "ATM",
+  "bank": "在银行"
+ },
+ "filters": {
+  "in": "📥 存款",
+  "eur": "💶 欧元",
+  "wc": "♿ 无障碍"
+ }
+}

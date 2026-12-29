@@ -1,0 +1,56 @@
+{
+ "tagline": "nejbližší bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Umístění",
+  "brand": "Značka",
+  "operator": "Provozovatel",
+  "cash_in": "Vklad hotovosti",
+  "currency:EUR": "Euro",
+  "opening_hours": "Otevírací doba",
+  "wheelchair": "Přístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "nocash": "💸 Bez hotovosti",
+  "broken": "⛔ Mimo provoz"
+ },
+ "landing": {
+  "headline": "Kde si vybrat hotovost?",
+  "lead": "Bankomaty v Rumunsku vyznačené v OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "💸",
+    "Došly peníze?",
+    "Nahlaste prázdný nebo rozbitý bankomat jedním klepnutím."
+   ],
+   [
+    "📥",
+    "Filtry",
+    "Vklad hotovosti, euro, přístup na vozíku, pokud je to vyznačeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Jaký poplatek zaplatím?",
+    "Aplikace to neví. Zeptejte se své banky a čtěte údaje na obrazovce bankomatu."
+   ],
+   [
+    "Chce aplikace údaje o kartě?",
+    "Ne. Nikdy sem nezadávejte údaje o kartě ani PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "atm": "bankomat",
+  "bank": "v bance"
+ },
+ "filters": {
+  "in": "📥 Vklad",
+  "eur": "💶 Euro",
+  "wc": "♿ Bezbariérové"
+ }
+}

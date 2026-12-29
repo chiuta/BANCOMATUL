@@ -1,0 +1,56 @@
+{
+ "tagline": "en yakın ATM",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Konum",
+  "brand": "Marka",
+  "operator": "İşletmeci",
+  "cash_in": "Para yatırma",
+  "currency:EUR": "Euro",
+  "opening_hours": "Saatler",
+  "wheelchair": "Tekerlekli sandalye erişimi"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "nocash": "💸 Para yok",
+  "broken": "⛔ Arızalı"
+ },
+ "landing": {
+  "headline": "Nereden nakit çekebilirim?",
+  "lead": "Romanya'da OpenStreetMap'te etiketlenmiş ATM'ler, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "💸",
+    "Para mı bitmiş?",
+    "Boş ya da arızalı ATM'yi tek dokunuşla bildir."
+   ],
+   [
+    "📥",
+    "Filtreler",
+    "Etiketlendiği yerlerde para yatırma, euro, tekerlekli sandalye erişimi."
+   ]
+  ],
+  "faq": [
+   [
+    "Ne kadar komisyon öderim?",
+    "Uygulama bunu bilmez. Bankana sor ve ATM ekranını oku."
+   ],
+   [
+    "Uygulama kart bilgisi ister mi?",
+    "Hayır. Buraya asla kart bilgisi ya da PIN girme."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "atm": "ATM",
+  "bank": "bankada"
+ },
+ "filters": {
+  "in": "📥 Yatırma",
+  "eur": "💶 Euro",
+  "wc": "♿ Erişilebilir"
+ }
+}

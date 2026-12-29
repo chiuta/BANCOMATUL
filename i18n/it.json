@@ -1,0 +1,56 @@
+{
+ "tagline": "il bancomat più vicino",
+ "singular": "Bancomat",
+ "fields": {
+  "amenity": "Posizione",
+  "brand": "Circuito",
+  "operator": "Gestore",
+  "cash_in": "Versamento contanti",
+  "currency:EUR": "Euro",
+  "opening_hours": "Orari",
+  "wheelchair": "Accesso in carrozzina"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "nocash": "💸 Senza contanti",
+  "broken": "⛔ Fuori servizio"
+ },
+ "landing": {
+  "headline": "Dove posso prelevare?",
+  "lead": "I bancomat della Romania indicati in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "💸",
+    "Senza contanti?",
+    "Segnala con un tocco un bancomat vuoto o guasto."
+   ],
+   [
+    "📥",
+    "Filtri",
+    "Versamento contanti, euro, accesso in carrozzina, dove indicati."
+   ]
+  ],
+  "faq": [
+   [
+    "Che commissione pagherò?",
+    "L’app non lo sa. Chiedi alla tua banca e leggi lo schermo del bancomat."
+   ],
+   [
+    "L’app chiede i dati della carta?",
+    "No. Non inserire mai qui i dati della carta o il PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "atm": "bancomat",
+  "bank": "in banca"
+ },
+ "filters": {
+  "in": "📥 Versamento",
+  "eur": "💶 Euro",
+  "wc": "♿ Accessibile"
+ }
+}

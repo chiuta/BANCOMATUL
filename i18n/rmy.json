@@ -1,0 +1,56 @@
+{
+ "tagline": "o maj paśutno bankomato",
+ "singular": "Bankomato",
+ "fields": {
+  "amenity": "Kaj si",
+  "brand": "Màrka",
+  "operator": "Operatori",
+  "cash_in": "Śaj thos lovenă",
+  "currency:EUR": "Euro",
+  "opening_hours": "Programo",
+  "wheelchair": "Aresipen rotenqe skaminesa"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "nocash": "💸 Naj love",
+  "broken": "⛔ Phaglo"
+ },
+ "landing": {
+  "headline": "Kaj śaj lav love?",
+  "lead": "Bankomatur ande Rumùnia markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "💸",
+    "Naj love?",
+    "Phen jekhe pićimnaça kana o bankomato si ćućo vaj phaglo."
+   ],
+   [
+    "📥",
+    "Filtrur",
+    "Thovipen lovenqo, euro, aresipen rotenqe skaminesa, kaj si markome."
+   ]
+  ],
+  "faq": [
+   [
+    "Kozom komisiono pokinava?",
+    "I aplikàcia na ʒanel. Puć ćiri bànka thaj drabar o ekràno e bankomatosqo."
+   ],
+   [
+    "I aplikàcia mangel e kartaqe datură?",
+    "Na. Ńikana na thov athe kartaqe datură vaj PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "atm": "bankomato",
+  "bank": "ande bànka"
+ },
+ "filters": {
+  "in": "📥 Thovipen",
+  "eur": "💶 Euro",
+  "wc": "♿ Aresimasqo"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "la plej proksima bankaŭtomato",
+ "singular": "Bankaŭtomato",
+ "fields": {
+  "amenity": "Situo",
+  "brand": "Marko",
+  "operator": "Funkciiganto",
+  "cash_in": "Enpago de kontanto",
+  "currency:EUR": "Eŭro",
+  "opening_hours": "Horaro",
+  "wheelchair": "Rulseĝa aliro"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "nocash": "💸 Sen kontanto",
+  "broken": "⛔ Ne funkcias"
+ },
+ "landing": {
+  "headline": "Kie mi povas preni kontanton?",
+  "lead": "Bankaŭtomatoj en Rumanio markitaj en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "💸",
+    "Sen kontanto?",
+    "Raportu malplenan aŭ difektitan bankaŭtomaton per unu tuŝo."
+   ],
+   [
+    "📥",
+    "Filtriloj",
+    "Enpago de kontanto, eŭro, rulseĝa aliro, kie markite."
+   ]
+  ],
+  "faq": [
+   [
+    "Kiun kotizon mi pagos?",
+    "La aplikaĵo ne scias. Demandu vian bankon kaj legu la ekranon de la bankaŭtomato."
+   ],
+   [
+    "Ĉu la aplikaĵo petas kartajn datumojn?",
+    "Ne. Neniam enigu kartajn datumojn aŭ PIN-kodon ĉi tie."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "atm": "bankaŭtomato",
+  "bank": "ĉe banko"
+ },
+ "filters": {
+  "in": "📥 Enpago",
+  "eur": "💶 Eŭro",
+  "wc": "♿ Alirebla"
+ }
+}

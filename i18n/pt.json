@@ -1,0 +1,56 @@
+{
+ "tagline": "o multibanco mais próximo",
+ "singular": "Multibanco",
+ "fields": {
+  "amenity": "Localização",
+  "brand": "Rede",
+  "operator": "Operador",
+  "cash_in": "Depósito de numerário",
+  "currency:EUR": "Euro",
+  "opening_hours": "Horário",
+  "wheelchair": "Acesso em cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ A funcionar",
+  "nocash": "💸 Sem dinheiro",
+  "broken": "⛔ Fora de serviço"
+ },
+ "landing": {
+  "headline": "Onde posso levantar dinheiro?",
+  "lead": "Caixas automáticas na Roménia marcadas no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "💸",
+    "Sem dinheiro?",
+    "Reporta com um toque uma caixa vazia ou avariada."
+   ],
+   [
+    "📥",
+    "Filtros",
+    "Depósito de numerário, euro, acesso em cadeira de rodas, quando marcados."
+   ]
+  ],
+  "faq": [
+   [
+    "Que comissão vou pagar?",
+    "A aplicação não sabe. Pergunta ao teu banco e lê o ecrã da caixa."
+   ],
+   [
+    "A aplicação pede dados do cartão?",
+    "Não. Nunca introduzas aqui dados do cartão ou um PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "atm": "multibanco",
+  "bank": "num banco"
+ },
+ "filters": {
+  "in": "📥 Depósito",
+  "eur": "💶 Euro",
+  "wc": "♿ Acessível"
+ }
+}

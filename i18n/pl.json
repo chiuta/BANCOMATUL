@@ -1,0 +1,56 @@
+{
+ "tagline": "najbliższy bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Lokalizacja",
+  "brand": "Sieć",
+  "operator": "Operator",
+  "cash_in": "Wpłata gotówki",
+  "currency:EUR": "Euro",
+  "opening_hours": "Godziny",
+  "wheelchair": "Dostęp dla wózków"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "nocash": "💸 Brak gotówki",
+  "broken": "⛔ Nieczynny"
+ },
+ "landing": {
+  "headline": "Gdzie wypłacić gotówkę?",
+  "lead": "Bankomaty w Rumunii oznaczone w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "💸",
+    "Brak gotówki?",
+    "Zgłoś pusty lub zepsuty bankomat jednym dotknięciem."
+   ],
+   [
+    "📥",
+    "Filtry",
+    "Wpłata gotówki, euro, dostęp dla wózków, jeśli oznaczono."
+   ]
+  ],
+  "faq": [
+   [
+    "Jaką zapłacę prowizję?",
+    "Aplikacja tego nie wie. Zapytaj swój bank i czytaj ekran bankomatu."
+   ],
+   [
+    "Czy aplikacja prosi o dane karty?",
+    "Nie. Nigdy nie wpisuj tu danych karty ani PIN-u."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "atm": "bankomat",
+  "bank": "w banku"
+ },
+ "filters": {
+  "in": "📥 Wpłata",
+  "eur": "💶 Euro",
+  "wc": "♿ Dostępny"
+ }
+}

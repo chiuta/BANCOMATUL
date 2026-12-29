@@ -1,0 +1,56 @@
+{
+ "tagline": "bankomati më i afërt",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Vendndodhja",
+  "brand": "Marka",
+  "operator": "Operatori",
+  "cash_in": "Depozitim parash",
+  "currency:EUR": "Euro",
+  "opening_hours": "Orari",
+  "wheelchair": "Qasje me karrocë"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "nocash": "💸 Pa para",
+  "broken": "⛔ Jashtë funksionit"
+ },
+ "landing": {
+  "headline": "Ku mund të tërheq para?",
+  "lead": "Bankomatët në Rumani të shënuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "💸",
+    "S'ka para?",
+    "Raporto me një prekje një bankomat bosh ose të prishur."
+   ],
+   [
+    "📥",
+    "Filtra",
+    "Depozitim parash, euro, qasje me karrocë, aty ku janë shënuar."
+   ]
+  ],
+  "faq": [
+   [
+    "Çfarë komisioni do të paguaj?",
+    "Aplikacioni nuk e di. Pyet bankën tënde dhe lexo ekranin e bankomatit."
+   ],
+   [
+    "A kërkon aplikacioni të dhëna karte?",
+    "Jo. Mos fut kurrë këtu të dhëna karte ose PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "atm": "bankomat",
+  "bank": "në bankë"
+ },
+ "filters": {
+  "in": "📥 Depozitim",
+  "eur": "💶 Euro",
+  "wc": "♿ Me qasje"
+ }
+}

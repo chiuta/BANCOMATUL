@@ -1,0 +1,56 @@
+{
+ "tagline": "el cajero más cercano",
+ "singular": "Cajero",
+ "fields": {
+  "amenity": "Ubicación",
+  "brand": "Red",
+  "operator": "Gestor",
+  "cash_in": "Ingreso de efectivo",
+  "currency:EUR": "Euros",
+  "opening_hours": "Horario",
+  "wheelchair": "Acceso en silla de ruedas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "nocash": "💸 Sin efectivo",
+  "broken": "⛔ Fuera de servicio"
+ },
+ "landing": {
+  "headline": "¿Dónde puedo sacar dinero?",
+  "lead": "Cajeros de Rumanía marcados en OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "💸",
+    "¿Sin efectivo?",
+    "Informa con un toque de un cajero vacío o averiado."
+   ],
+   [
+    "📥",
+    "Filtros",
+    "Ingreso de efectivo, euros y acceso en silla de ruedas, cuando está indicado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Qué comisión pagaré?",
+    "La app no lo sabe. Pregunta a tu banco y lee la pantalla del cajero."
+   ],
+   [
+    "¿La app pide datos de la tarjeta?",
+    "No. Nunca introduzcas aquí datos de tarjeta ni el PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "atm": "cajero",
+  "bank": "en un banco"
+ },
+ "filters": {
+  "in": "📥 Ingresos",
+  "eur": "💶 Euros",
+  "wc": "♿ Accesible"
+ }
+}

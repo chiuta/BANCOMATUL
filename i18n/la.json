@@ -1,0 +1,56 @@
+{
+ "tagline": "automatum nummarium proximum",
+ "singular": "Automatum nummarium",
+ "fields": {
+  "amenity": "Situs",
+  "brand": "Nota",
+  "operator": "Curator",
+  "cash_in": "Depositio pecuniae",
+  "currency:EUR": "Euro",
+  "opening_hours": "Horae",
+  "wheelchair": "Aditus sellae rotatili"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "nocash": "💸 Sine pecunia",
+  "broken": "⛔ Non operatur"
+ },
+ "landing": {
+  "headline": "Ubi pecuniam numeratam capiam?",
+  "lead": "Automata nummaria Romaniae in OpenStreetMap notata, cum nuntiis hominum.",
+  "cards": [
+   [
+    "💸",
+    "Sine pecunia?",
+    "Automatum vacuum aut fractum uno tactu nuntia."
+   ],
+   [
+    "📥",
+    "Cribra",
+    "Depositio, euro, aditus sellae rotatili, ubi notata sunt."
+   ]
+  ],
+  "faq": [
+   [
+    "Quam mercedem solvam?",
+    "Applicatio nescit. Argentariam tuam interroga et quadrum automati lege."
+   ],
+   [
+    "Rogatne applicatio data chartae?",
+    "Minime. Numquam hic data chartae aut numerum secretum inscribe."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "atm": "automatum",
+  "bank": "in argentaria"
+ },
+ "filters": {
+  "in": "📥 Depositio",
+  "eur": "💶 Euro",
+  "wc": "♿ Pervium"
+ }
+}
