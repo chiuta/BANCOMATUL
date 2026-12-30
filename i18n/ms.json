@@ -1,0 +1,56 @@
+{
+ "tagline": "ATM terdekat",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Lokasi",
+  "brand": "Jenama",
+  "operator": "Pengendali",
+  "cash_in": "Deposit tunai",
+  "currency:EUR": "Euro",
+  "opening_hours": "Waktu operasi",
+  "wheelchair": "Akses kerusi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "nocash": "💸 Kehabisan wang",
+  "broken": "⛔ Tidak berfungsi"
+ },
+ "landing": {
+  "headline": "Di mana saya boleh keluarkan wang?",
+  "lead": "ATM di Romania yang ditandakan di OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "💸",
+    "Kehabisan wang?",
+    "Laporkan ATM kosong atau rosak dengan satu ketikan."
+   ],
+   [
+    "📥",
+    "Penapis",
+    "Deposit tunai, euro, akses kerusi roda, jika ditandakan."
+   ]
+  ],
+  "faq": [
+   [
+    "Berapa yuran yang perlu dibayar?",
+    "Aplikasi tidak tahu. Tanya bank anda dan baca skrin ATM."
+   ],
+   [
+    "Adakah aplikasi meminta data kad?",
+    "Tidak. Jangan sekali-kali masukkan data kad atau PIN di sini."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "atm": "ATM",
+  "bank": "di bank"
+ },
+ "filters": {
+  "in": "📥 Deposit",
+  "eur": "💶 Euro",
+  "wc": "♿ Mudah diakses"
+ }
+}
