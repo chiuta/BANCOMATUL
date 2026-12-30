@@ -1,0 +1,56 @@
+{
+ "tagline": "nærmeste minibank",
+ "singular": "Minibank",
+ "fields": {
+  "amenity": "Plassering",
+  "brand": "Merke",
+  "operator": "Operatør",
+  "cash_in": "Kontantinnskudd",
+  "currency:EUR": "Euro",
+  "opening_hours": "Åpningstider",
+  "wheelchair": "Rullestoltilgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "nocash": "💸 Tom for penger",
+  "broken": "⛔ Ute av drift"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg ta ut kontanter?",
+  "lead": "Minibanker i Romania merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "💸",
+    "Tom for penger?",
+    "Meld fra om en tom eller ødelagt minibank med ett trykk."
+   ],
+   [
+    "📥",
+    "Filtre",
+    "Kontantinnskudd, euro, rullestoltilgang, der det er merket."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvilket gebyr må jeg betale?",
+    "Det vet ikke appen. Spør banken din og les det som står på minibankskjermen."
+   ],
+   [
+    "Ber appen om kortopplysninger?",
+    "Nei. Skriv aldri inn kortopplysninger eller PIN-kode her."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "atm": "Minibank",
+  "bank": "i en bank"
+ },
+ "filters": {
+  "in": "📥 Innskudd",
+  "eur": "💶 Euro",
+  "wc": "♿ Tilgjengelig"
+ }
+}

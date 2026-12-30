@@ -1,0 +1,56 @@
+{
+ "tagline": "ang pinakamalapit na ATM",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Lokasyon",
+  "brand": "Brand",
+  "operator": "Operator",
+  "cash_in": "Pagdeposito ng cash",
+  "currency:EUR": "Euro",
+  "opening_hours": "Oras",
+  "wheelchair": "Access sa wheelchair"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "nocash": "💸 Ubos ang cash",
+  "broken": "⛔ Hindi gumagana"
+ },
+ "landing": {
+  "headline": "Saan ako makakakuha ng cash?",
+  "lead": "Mga ATM sa Romania na naka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "💸",
+    "Ubos ang cash?",
+    "Iulat ang walang laman o sirang ATM sa isang tap."
+   ],
+   [
+    "📥",
+    "Mga filter",
+    "Pagdeposito ng cash, euro, access sa wheelchair, kung naka-tag."
+   ]
+  ],
+  "faq": [
+   [
+    "Magkano ang sisingiling bayad?",
+    "Hindi alam ng app. Magtanong sa iyong bangko at basahin ang screen ng ATM."
+   ],
+   [
+    "Hinihingi ba ng app ang datos ng card?",
+    "Hindi. Huwag kailanman maglagay ng datos ng card o PIN dito."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "atm": "ATM",
+  "bank": "sa bangko"
+ },
+ "filters": {
+  "in": "📥 Deposito",
+  "eur": "💶 Euro",
+  "wc": "♿ Accessible"
+ }
+}
