@@ -1,0 +1,56 @@
+{
+ "tagline": "cây ATM gần nhất",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Vị trí",
+  "brand": "Thương hiệu",
+  "operator": "Đơn vị vận hành",
+  "cash_in": "Nộp tiền mặt",
+  "currency:EUR": "Euro",
+  "opening_hours": "Giờ mở cửa",
+  "wheelchair": "Lối cho xe lăn"
+ },
+ "reports": {
+  "ok": "✅ Đang hoạt động",
+  "nocash": "💸 Hết tiền",
+  "broken": "⛔ Ngừng hoạt động"
+ },
+ "landing": {
+  "headline": "Rút tiền ở đâu?",
+  "lead": "Cây ATM ở Romania được gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "💸",
+    "Hết tiền?",
+    "Báo cây ATM hết tiền hoặc hỏng bằng một chạm."
+   ],
+   [
+    "📥",
+    "Bộ lọc",
+    "Nộp tiền, euro, lối cho xe lăn, ở nơi có gắn thẻ."
+   ]
+  ],
+  "faq": [
+   [
+    "Tôi phải trả phí bao nhiêu?",
+    "Ứng dụng không biết. Hãy hỏi ngân hàng của bạn và đọc màn hình ATM."
+   ],
+   [
+    "Ứng dụng có hỏi dữ liệu thẻ không?",
+    "Không. Đừng bao giờ nhập dữ liệu thẻ hay mã PIN ở đây."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "atm": "ATM",
+  "bank": "tại ngân hàng"
+ },
+ "filters": {
+  "in": "📥 Nộp tiền",
+  "eur": "💶 Euro",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}
