@@ -1,0 +1,56 @@
+{
+ "tagline": "ATM terdekat",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Lokasi",
+  "brand": "Merek",
+  "operator": "Operator",
+  "cash_in": "Setor tunai",
+  "currency:EUR": "Euro",
+  "opening_hours": "Jam buka",
+  "wheelchair": "Akses kursi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "nocash": "💸 Uang habis",
+  "broken": "⛔ Tidak berfungsi"
+ },
+ "landing": {
+  "headline": "Di mana saya bisa ambil uang?",
+  "lead": "ATM di Rumania yang ditandai di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "💸",
+    "Uang habis?",
+    "Laporkan ATM kosong atau rusak dengan satu ketukan."
+   ],
+   [
+    "📥",
+    "Filter",
+    "Setor tunai, euro, akses kursi roda, bila ditandai."
+   ]
+  ],
+  "faq": [
+   [
+    "Berapa biaya yang saya bayar?",
+    "Aplikasi tidak tahu. Tanyakan bank Anda dan baca layar ATM."
+   ],
+   [
+    "Apakah aplikasi meminta data kartu?",
+    "Tidak. Jangan pernah memasukkan data kartu atau PIN di sini."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "atm": "ATM",
+  "bank": "di bank"
+ },
+ "filters": {
+  "in": "📥 Setor",
+  "eur": "💶 Euro",
+  "wc": "♿ Dapat diakses"
+ }
+}
