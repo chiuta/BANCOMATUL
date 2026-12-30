@@ -1,0 +1,56 @@
+{
+ "tagline": "el caixer més proper",
+ "singular": "Caixer automàtic",
+ "fields": {
+  "amenity": "Ubicació",
+  "brand": "Marca",
+  "operator": "Operador",
+  "cash_in": "Ingrés d'efectiu",
+  "currency:EUR": "Euro",
+  "opening_hours": "Horari",
+  "wheelchair": "Accés amb cadira de rodes"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "nocash": "💸 Sense diners",
+  "broken": "⛔ Fora de servei"
+ },
+ "landing": {
+  "headline": "On puc treure diners?",
+  "lead": "Caixers automàtics de Romania marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "💸",
+    "Sense diners?",
+    "Informeu d'un caixer buit o avariat amb un toc."
+   ],
+   [
+    "📥",
+    "Filtres",
+    "Ingrés d'efectiu, euros, accés amb cadira, on estigui marcat."
+   ]
+  ],
+  "faq": [
+   [
+    "Quina comissió pagaré?",
+    "L'aplicació no ho sap. Pregunteu al banc i llegiu la pantalla del caixer."
+   ],
+   [
+    "L'aplicació demana dades de la targeta?",
+    "No. No introduïu mai aquí dades de targeta ni el PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "atm": "Caixer automàtic",
+  "bank": "al banc"
+ },
+ "filters": {
+  "in": "📥 Ingrés",
+  "eur": "💶 Euro",
+  "wc": "♿ Accessible"
+ }
+}
