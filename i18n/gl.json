@@ -1,0 +1,56 @@
+{
+ "tagline": "o caixeiro máis próximo",
+ "singular": "Caixeiro",
+ "fields": {
+  "amenity": "Localización",
+  "brand": "Marca",
+  "operator": "Operador",
+  "cash_in": "Ingreso de efectivo",
+  "currency:EUR": "Euros",
+  "opening_hours": "Horario",
+  "wheelchair": "Acceso en cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "nocash": "💸 Sen efectivo",
+  "broken": "⛔ Fóra de servizo"
+ },
+ "landing": {
+  "headline": "Onde podo sacar diñeiro?",
+  "lead": "Caixeiros automáticos en Romanía etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "💸",
+    "Sen efectivo?",
+    "Comunica cun toque un caixeiro baleiro ou avariado."
+   ],
+   [
+    "📥",
+    "Filtros",
+    "Ingreso de efectivo, euros, acceso en cadeira de rodas, onde estea etiquetado."
+   ]
+  ],
+  "faq": [
+   [
+    "Que comisión vou pagar?",
+    "A aplicación non o sabe. Pregunta no teu banco e le a pantalla do caixeiro."
+   ],
+   [
+    "A aplicación pide datos da tarxeta?",
+    "Non. Nunca introduzas aquí datos da tarxeta nin un PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "atm": "Caixeiro",
+  "bank": "nun banco"
+ },
+ "filters": {
+  "in": "📥 Ingreso",
+  "eur": "💶 Euros",
+  "wc": "♿ Accesible"
+ }
+}

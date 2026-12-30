@@ -1,0 +1,56 @@
+{
+ "tagline": "ATMya herî nêzîk",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Cih",
+  "brand": "Marka",
+  "operator": "Operator",
+  "cash_in": "Danîna pereyê nexd",
+  "currency:EUR": "Euro",
+  "opening_hours": "Demjimêr",
+  "wheelchair": "Gihîştina bi kursiya bi teker"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "nocash": "💸 Pere tê de nemaye",
+  "broken": "⛔ Xerabe ye"
+ },
+ "landing": {
+  "headline": "Ez li ku dikarim pereyê nexd bistînim?",
+  "lead": "ATMyên li Romanyayê yên di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "💸",
+    "Pere tê de nemaye?",
+    "ATMyeke vala an xerabe bi tikandinekê ragihîne."
+   ],
+   [
+    "📥",
+    "Parzûn",
+    "Danîna pereyê nexd, euro, gihîştina bi kursiya bi teker, li cihên nîşankirî."
+   ]
+  ],
+  "faq": [
+   [
+    "Ez ê çiqas xerc bidim?",
+    "Sepan nizane. Ji banka xwe bipirse û ekrana ATMyê bixwîne."
+   ],
+   [
+    "Sepan daneyên kartê dixwaze?",
+    "Na. Qet li vir daneyên kartê an PIN nenivîse."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "atm": "ATM",
+  "bank": "li bankekê"
+ },
+ "filters": {
+  "in": "📥 Danîn",
+  "eur": "💶 Euro",
+  "wc": "♿ Gihîştbar"
+ }
+}

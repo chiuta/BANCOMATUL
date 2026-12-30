@@ -1,0 +1,56 @@
+{
+ "tagline": "ən yaxın bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Yerləşmə",
+  "brand": "Brend",
+  "operator": "Operator",
+  "cash_in": "Nağd pul mədaxili",
+  "currency:EUR": "Avro",
+  "opening_hours": "İş saatları",
+  "wheelchair": "Əlil arabası ilə giriş"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "nocash": "💸 Nağd pul qurtarıb",
+  "broken": "⛔ Nasazdır"
+ },
+ "landing": {
+  "headline": "Nağd pulu haradan götürə bilərəm?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edilmiş bankomatlar və insanların bildirişləri.",
+  "cards": [
+   [
+    "💸",
+    "Nağd pul qurtarıb?",
+    "Boş və ya xarab bankomatı bir toxunuşla bildirin."
+   ],
+   [
+    "📥",
+    "Filtrlər",
+    "Nağd pul mədaxili, avro, əlil arabası ilə giriş — qeyd edildiyi yerlərdə."
+   ]
+  ],
+  "faq": [
+   [
+    "Hansı komissiyanı ödəyəcəyəm?",
+    "Tətbiq bunu bilmir. Bankınızdan soruşun və bankomatın ekranını oxuyun."
+   ],
+   [
+    "Tətbiq kart məlumatı istəyirmi?",
+    "Xeyr. Burada heç vaxt kart məlumatı və ya PIN daxil etməyin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "atm": "Bankomat",
+  "bank": "bankda"
+ },
+ "filters": {
+  "in": "📥 Mədaxil",
+  "eur": "💶 Avro",
+  "wc": "♿ Əlçatan"
+ }
+}

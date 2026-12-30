@@ -1,0 +1,56 @@
+{
+ "tagline": "kutxazain automatiko hurbilena",
+ "singular": "Kutxazaina",
+ "fields": {
+  "amenity": "Kokalekua",
+  "brand": "Marka",
+  "operator": "Operadorea",
+  "cash_in": "Dirua sartzea",
+  "currency:EUR": "Euroa",
+  "opening_hours": "Ordutegia",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "nocash": "💸 Dirurik gabe",
+  "broken": "⛔ Matxuratuta"
+ },
+ "landing": {
+  "headline": "Non atera dezaket dirua?",
+  "lead": "Errumaniako kutxazain automatikoak, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "💸",
+    "Dirurik ez?",
+    "Jakinarazi kutxazain huts edo hautsi bat sakatze bakarrarekin."
+   ],
+   [
+    "📥",
+    "Iragazkiak",
+    "Dirua sartzea, euroa, gurpil-aulkiarentzako sarbidea, etiketatuta dagoenean."
+   ]
+  ],
+  "faq": [
+   [
+    "Zer komisio ordainduko dut?",
+    "Aplikazioak ez daki. Galdetu zure bankuari eta irakurri kutxazainaren pantaila."
+   ],
+   [
+    "Aplikazioak txartelaren datuak eskatzen ditu?",
+    "Ez. Ez sartu inoiz hemen txartelaren daturik edo PIN kodea."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "atm": "Kutxazaina",
+  "bank": "banku batean"
+ },
+ "filters": {
+  "in": "📥 Dirua sartzea",
+  "eur": "💶 Euroa",
+  "wc": "♿ Irisgarria"
+ }
+}

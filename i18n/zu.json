@@ -1,0 +1,56 @@
+{
+ "tagline": "i-ATM eseduze kakhulu",
+ "singular": "I-ATM",
+ "fields": {
+  "amenity": "Indawo",
+  "brand": "Umkhiqizo",
+  "operator": "Umsebenzisi ophethe",
+  "cash_in": "Ukufaka ukheshi",
+  "currency:EUR": "I-Euro",
+  "opening_hours": "Amahora",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "nocash": "💸 Ayinamali",
+  "broken": "⛔ Ayisebenzi"
+ },
+ "landing": {
+  "headline": "Ngingawutholaphi ukheshi?",
+  "lead": "Ama-ATM aseRomania amakwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "💸",
+    "Ayinamali?",
+    "Bika i-ATM engenalutho noma ephukile ngokuthepha kanye."
+   ],
+   [
+    "📥",
+    "Izihlungi",
+    "Ukufaka ukheshi, i-euro, ukufinyeleleka ngesihlalo sabakhubazekile, lapho kumakiwe khona."
+   ]
+  ],
+  "faq": [
+   [
+    "Ngizokhokha imali engakanani yenkokhelo?",
+    "I-app ayazi. Buza ibhange lakho futhi ufunde isikrini se-ATM."
+   ],
+   [
+    "Ingabe i-app icela idatha yekhadi?",
+    "Cha. Ungalokothi ufake idatha yekhadi noma i-PIN lapha."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "atm": "I-ATM",
+  "bank": "ebhange"
+ },
+ "filters": {
+  "in": "📥 Ukufaka imali",
+  "eur": "💶 I-Euro",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

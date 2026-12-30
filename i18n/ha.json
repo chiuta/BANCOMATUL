@@ -1,0 +1,56 @@
+{
+ "tagline": "ATM mafi kusa",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Wuri",
+  "brand": "Alamar kamfani",
+  "operator": "Mai gudanarwa",
+  "cash_in": "Ajiye kuɗi",
+  "currency:EUR": "Yuro",
+  "opening_hours": "Lokutan aiki",
+  "wheelchair": "Shigar keken guragu"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "nocash": "💸 Kuɗi sun ƙare",
+  "broken": "⛔ Ba ya aiki"
+ },
+ "landing": {
+  "headline": "A ina zan sami kuɗi?",
+  "lead": "ATM a Romania da aka yi wa alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "💸",
+    "Kuɗi sun ƙare?",
+    "Ba da rahoton ATM mara kuɗi ko lalatacce da dannawa ɗaya."
+   ],
+   [
+    "📥",
+    "Matata",
+    "Ajiye kuɗi, yuro, shigar keken guragu, inda aka yi alama."
+   ]
+  ],
+  "faq": [
+   [
+    "Nawa zan biya na caji?",
+    "Manhajar ba ta sani ba. Tambayi bankinka kuma ka karanta allon ATM."
+   ],
+   [
+    "Shin manhajar tana neman bayanan kati?",
+    "A'a. Kada ka taɓa shigar da bayanan kati ko PIN a nan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "atm": "ATM",
+  "bank": "a banki"
+ },
+ "filters": {
+  "in": "📥 Ajiya",
+  "eur": "💶 Yuro",
+  "wc": "♿ Ana iya shiga"
+ }
+}

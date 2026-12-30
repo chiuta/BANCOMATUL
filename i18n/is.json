@@ -1,0 +1,56 @@
+{
+ "tagline": "næsti hraðbanki",
+ "singular": "Hraðbanki",
+ "fields": {
+  "amenity": "Staðsetning",
+  "brand": "Vörumerki",
+  "operator": "Rekstraraðili",
+  "cash_in": "Innborgun reiðufjár",
+  "currency:EUR": "Evrur",
+  "opening_hours": "Opnunartími",
+  "wheelchair": "Hjólastólaaðgengi"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "nocash": "💸 Peningalaus",
+  "broken": "⛔ Úr notkun"
+ },
+ "landing": {
+  "headline": "Hvar get ég tekið út reiðufé?",
+  "lead": "Hraðbankar í Rúmeníu sem merktir eru í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "💸",
+    "Enginn peningur?",
+    "Tilkynntu tóman eða bilaðan hraðbanka með einni snertingu."
+   ],
+   [
+    "📥",
+    "Síur",
+    "Innborgun reiðufjár, evrur, hjólastólaaðgengi, þar sem það er merkt."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvaða gjald þarf ég að borga?",
+    "Appið veit það ekki. Spyrðu bankann þinn og lestu það sem stendur á skjá hraðbankans."
+   ],
+   [
+    "Biður appið um kortaupplýsingar?",
+    "Nei. Aldrei slá inn kortaupplýsingar eða PIN-númer hér."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "atm": "Hraðbanki",
+  "bank": "í banka"
+ },
+ "filters": {
+  "in": "📥 Innborgun",
+  "eur": "💶 Evrur",
+  "wc": "♿ Aðgengilegt"
+ }
+}

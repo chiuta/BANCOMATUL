@@ -1,0 +1,56 @@
+{
+ "tagline": "de nooste Bankautomat",
+ "singular": "Bankautomat",
+ "fields": {
+  "amenity": "Standuert",
+  "brand": "Mark",
+  "operator": "Bedreiwer",
+  "cash_in": "Boergeld abezuelen",
+  "currency:EUR": "Euro",
+  "opening_hours": "Ëffnungszäiten",
+  "wheelchair": "Zougang mam Rollstull"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "nocash": "💸 Keng Suen",
+  "broken": "⛔ Ausser Betrib"
+ },
+ "landing": {
+  "headline": "Wou kréien ech Boergeld?",
+  "lead": "Bankautomaten a Rumänien, déi an OpenStreetMap agedroe sinn, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "💸",
+    "Keng Suen am Automat?",
+    "Mellt e eidelen oder futtisse Bankautomat mat engem Tipp."
+   ],
+   [
+    "📥",
+    "Filteren",
+    "Boergeld abezuelen, Euro, Zougang mam Rollstull, wou agedroen."
+   ]
+  ],
+  "faq": [
+   [
+    "Wéi eng Käschte muss ech bezuelen?",
+    "D'App weess et net. Frot Är Bank a liest um Bildschierm vum Automat."
+   ],
+   [
+    "Freet d'App no Kaartendaten?",
+    "Nee. Gitt hei ni Kaartendaten oder e PIN an."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "atm": "Bankautomat",
+  "bank": "bei enger Bank"
+ },
+ "filters": {
+  "in": "📥 Abezuelen",
+  "eur": "💶 Euro",
+  "wc": "♿ Zougänglech"
+ }
+}

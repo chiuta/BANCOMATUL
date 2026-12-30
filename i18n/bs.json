@@ -1,0 +1,56 @@
+{
+ "tagline": "najbliži bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Lokacija",
+  "brand": "Brend",
+  "operator": "Operator",
+  "cash_in": "Uplata gotovine",
+  "currency:EUR": "Euro",
+  "opening_hours": "Radno vrijeme",
+  "wheelchair": "Pristup za invalidska kolica"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "nocash": "💸 Nema gotovine",
+  "broken": "⛔ Van funkcije"
+ },
+ "landing": {
+  "headline": "Gdje mogu podići gotovinu?",
+  "lead": "Bankomati u Rumuniji označeni u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "💸",
+    "Nema gotovine?",
+    "Prijavite prazan ili pokvaren bankomat jednim dodirom."
+   ],
+   [
+    "📥",
+    "Filteri",
+    "Uplata gotovine, euro, pristup za invalidska kolica, gdje je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Koliku ću naknadu platiti?",
+    "Aplikacija to ne zna. Pitajte svoju banku i pročitajte ekran bankomata."
+   ],
+   [
+    "Da li aplikacija traži podatke o kartici?",
+    "Ne. Nikada ovdje ne unosite podatke o kartici niti PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "atm": "Bankomat",
+  "bank": "u banci"
+ },
+ "filters": {
+  "in": "📥 Uplata",
+  "eur": "💶 Euro",
+  "wc": "♿ Pristupačno"
+ }
+}

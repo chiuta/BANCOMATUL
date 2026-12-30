@@ -1,0 +1,56 @@
+{
+ "tagline": "y peiriant arian agosaf",
+ "singular": "Peiriant arian",
+ "fields": {
+  "amenity": "Lleoliad",
+  "brand": "Brand",
+  "operator": "Gweithredwr",
+  "cash_in": "Adneuo arian parod",
+  "currency:EUR": "Ewro",
+  "opening_hours": "Oriau",
+  "wheelchair": "Mynediad i gadair olwyn"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "nocash": "💸 Dim arian ynddo",
+  "broken": "⛔ Ddim yn gweithio"
+ },
+ "landing": {
+  "headline": "Ble alla i gael arian parod?",
+  "lead": "Peiriannau arian yn Rwmania a dagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "💸",
+    "Dim arian ynddo?",
+    "Rhowch wybod am beiriant arian gwag neu wedi torri ag un tap."
+   ],
+   [
+    "📥",
+    "Hidlyddion",
+    "Adneuo arian parod, ewro, mynediad i gadair olwyn, lle maent wedi'u tagio."
+   ]
+  ],
+  "faq": [
+   [
+    "Pa ffi fydda i'n ei thalu?",
+    "Nid yw'r ap yn gwybod. Gofynnwch i'ch banc a darllenwch sgrin y peiriant arian."
+   ],
+   [
+    "Ydy'r ap yn gofyn am ddata cerdyn?",
+    "Nac ydy. Peidiwch byth â rhoi data cerdyn na PIN yma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "atm": "Peiriant arian",
+  "bank": "mewn banc"
+ },
+ "filters": {
+  "in": "📥 Adneuo",
+  "eur": "💶 Ewro",
+  "wc": "♿ Hygyrch"
+ }
+}

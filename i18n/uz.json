@@ -1,0 +1,56 @@
+{
+ "tagline": "eng yaqin bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Joylashgan joyi",
+  "brand": "Brend",
+  "operator": "Operator",
+  "cash_in": "Naqd pul kiritish",
+  "currency:EUR": "Yevro",
+  "opening_hours": "Ish vaqti",
+  "wheelchair": "Nogironlar aravachasida kirish"
+ },
+ "reports": {
+  "ok": "✅ Ishlayapti",
+  "nocash": "💸 Naqd pul tugagan",
+  "broken": "⛔ Ishlamayapti"
+ },
+ "landing": {
+  "headline": "Naqd pulni qayerdan olsam boʻladi?",
+  "lead": "Ruminiyadagi OpenStreetMapʼda belgilangan bankomatlar va odamlarning xabarlari.",
+  "cards": [
+   [
+    "💸",
+    "Naqd pul tugaganmi?",
+    "Boʻsh yoki buzilgan bankomat haqida bir bosishda xabar bering."
+   ],
+   [
+    "📥",
+    "Filtrlar",
+    "Naqd pul kiritish, yevro, aravachada kirish — belgilangan joylarda."
+   ]
+  ],
+  "faq": [
+   [
+    "Qancha komissiya toʻlayman?",
+    "Ilova buni bilmaydi. Bankingizdan soʻrang va bankomat ekranini oʻqing."
+   ],
+   [
+    "Ilova karta maʼlumotlarini soʻraydimi?",
+    "Yoʻq. Bu yerga hech qachon karta maʼlumotlarini yoki PIN kodni kiritmang."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "atm": "Bankomat",
+  "bank": "bankda"
+ },
+ "filters": {
+  "in": "📥 Pul kiritish",
+  "eur": "💶 Yevro",
+  "wc": "♿ Qulay kirish"
+ }
+}

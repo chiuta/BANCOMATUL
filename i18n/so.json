@@ -1,0 +1,56 @@
+{
+ "tagline": "ATM-ka ugu dhow",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Meesha",
+  "brand": "Summadda",
+  "operator": "Hawlwadeenka",
+  "cash_in": "Lacag dhigasho",
+  "currency:EUR": "Euro",
+  "opening_hours": "Saacadaha",
+  "wheelchair": "Gelitaanka kursiga curyaanka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "nocash": "💸 Lacag kama jirto",
+  "broken": "⛔ Ma shaqeynayo"
+ },
+ "landing": {
+  "headline": "Xaggee lacag ka heli karaa?",
+  "lead": "ATM-yada Romania ee ku calaamadsan OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "💸",
+    "Lacag ma ka dhammaatay?",
+    "Hal taabasho ku soo sheeg ATM madhan ama jaban."
+   ],
+   [
+    "📥",
+    "Shaandhooyin",
+    "Lacag dhigasho, euro, gelitaanka kursiga curyaanka, meesha lagu calaamadiyay."
+   ]
+  ],
+  "faq": [
+   [
+    "Khidmad intee le'eg ayaan bixinayaa?",
+    "App-ku ma oga. Weydii bangigaaga oo akhri shaashadda ATM-ka."
+   ],
+   [
+    "App-ku ma weydiiyaa xogta kaarka?",
+    "Maya. Marna halkan ha gelin xogta kaarka ama PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "atm": "ATM",
+  "bank": "bangi ku yaal"
+ },
+ "filters": {
+  "in": "📥 Dhigasho",
+  "eur": "💶 Euro",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

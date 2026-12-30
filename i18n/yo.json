@@ -1,0 +1,56 @@
+{
+ "tagline": "ATM tó súnmọ́ jù",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Ipò",
+  "brand": "Àmì ilé-iṣẹ́",
+  "operator": "Olùṣàkóso",
+  "cash_in": "Ìfowópamọ́ owó ọwọ́",
+  "currency:EUR": "Euro",
+  "opening_hours": "Àwọn wákàtí",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "nocash": "💸 Owó ti tán",
+  "broken": "⛔ Kò ṣiṣẹ́"
+ },
+ "landing": {
+  "headline": "Níbo ni mo ti lè gba owó?",
+  "lead": "Àwọn ATM ní Romania tí a sàmì sí nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "💸",
+    "Owó ti tán?",
+    "Jábọ̀ ATM tó ṣófo tàbí tó bàjẹ́ pẹ̀lú ìtẹ̀ kan."
+   ],
+   [
+    "📥",
+    "Àwọn asẹ́",
+    "Ìfowópamọ́, euro, ìwọlé fún kẹ̀kẹ́ arọ, níbi tí a bá sàmì sí i."
+   ]
+  ],
+  "faq": [
+   [
+    "Èló ni owó iṣẹ́ tí màá san?",
+    "Áàpù náà kò mọ̀. Béèrè lọ́wọ́ báǹkì rẹ kí o sì ka ojú ìbòjú ATM."
+   ],
+   [
+    "Ṣé áàpù náà ń béèrè dátà káàdì?",
+    "Rárá. Má ṣe tẹ dátà káàdì tàbí PIN síbí láé."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "atm": "ATM",
+  "bank": "ní báǹkì"
+ },
+ "filters": {
+  "in": "📥 Ìfowópamọ́",
+  "eur": "💶 Euro",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}
