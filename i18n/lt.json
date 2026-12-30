@@ -1,0 +1,56 @@
+{
+ "tagline": "artimiausias bankomatas",
+ "singular": "Bankomatas",
+ "fields": {
+  "amenity": "Vieta",
+  "brand": "Prekės ženklas",
+  "operator": "Operatorius",
+  "cash_in": "Grynųjų įnešimas",
+  "currency:EUR": "Eurai",
+  "opening_hours": "Darbo laikas",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "nocash": "💸 Baigėsi pinigai",
+  "broken": "⛔ Neveikia"
+ },
+ "landing": {
+  "headline": "Kur gauti grynųjų?",
+  "lead": "Bankomatai Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "💸",
+    "Baigėsi pinigai?",
+    "Vienu bakstelėjimu praneškite apie tuščią ar sugedusį bankomatą."
+   ],
+   [
+    "📥",
+    "Filtrai",
+    "Įnešimas, eurai, prieiga vežimėliui, kur pažymėta."
+   ]
+  ],
+  "faq": [
+   [
+    "Kokį mokestį mokėsiu?",
+    "Programėlė nežino. Klauskite banko ir skaitykite bankomato ekraną."
+   ],
+   [
+    "Ar programėlė prašo kortelės duomenų?",
+    "Ne. Niekada čia neveskite kortelės duomenų ar PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "atm": "Bankomatas",
+  "bank": "banke"
+ },
+ "filters": {
+  "in": "📥 Įnešimas",
+  "eur": "💶 Eurai",
+  "wc": "♿ Pritaikyta"
+ }
+}

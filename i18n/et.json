@@ -1,0 +1,56 @@
+{
+ "tagline": "lähim sularahaautomaat",
+ "singular": "Sularahaautomaat",
+ "fields": {
+  "amenity": "Asukoht",
+  "brand": "Kaubamärk",
+  "operator": "Haldaja",
+  "cash_in": "Sularaha sissemakse",
+  "currency:EUR": "Euro",
+  "opening_hours": "Lahtiolekuajad",
+  "wheelchair": "Ratastooliga ligipääs"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "nocash": "💸 Sularaha otsas",
+  "broken": "⛔ Rikkis"
+ },
+ "landing": {
+  "headline": "Kust saab sularaha?",
+  "lead": "Rumeenia sularahaautomaadid OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "💸",
+    "Raha otsas?",
+    "Teata tühjast või katkisest automaadist ühe puudutusega."
+   ],
+   [
+    "📥",
+    "Filtrid",
+    "Sissemakse, euro ja ratastooliga ligipääs, kui märgitud."
+   ]
+  ],
+  "faq": [
+   [
+    "Millist teenustasu maksan?",
+    "Rakendus ei tea. Küsi oma pangast ja loe automaadi ekraanilt."
+   ],
+   [
+    "Kas rakendus küsib kaardiandmeid?",
+    "Ei. Ära sisesta siia kunagi kaardiandmeid ega PIN-koodi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "atm": "Sularahaautomaat",
+  "bank": "pangas"
+ },
+ "filters": {
+  "in": "📥 Sissemakse",
+  "eur": "💶 Euro",
+  "wc": "♿ Ligipääsetav"
+ }
+}

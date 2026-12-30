@@ -1,0 +1,56 @@
+{
+ "tagline": "tuvākais bankomāts",
+ "singular": "Bankomāts",
+ "fields": {
+  "amenity": "Atrašanās vieta",
+  "brand": "Zīmols",
+  "operator": "Apsaimniekotājs",
+  "cash_in": "Skaidras naudas iemaksa",
+  "currency:EUR": "Eiro",
+  "opening_hours": "Darba laiks",
+  "wheelchair": "Pieejams ratiņkrēslā"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "nocash": "💸 Beigusies nauda",
+  "broken": "⛔ Nedarbojas"
+ },
+ "landing": {
+  "headline": "Kur dabūt skaidru naudu?",
+  "lead": "Bankomāti Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "💸",
+    "Nav naudas?",
+    "Ziņo par tukšu vai bojātu bankomātu ar vienu pieskārienu."
+   ],
+   [
+    "📥",
+    "Filtri",
+    "Iemaksa, eiro, pieejamība ratiņkrēslā, ja atzīmēts."
+   ]
+  ],
+  "faq": [
+   [
+    "Cik liela būs komisija?",
+    "Lietotne to nezina. Jautā bankai un izlasi bankomāta ekrānu."
+   ],
+   [
+    "Vai lietotne prasa kartes datus?",
+    "Nē. Nekad neievadi šeit kartes datus vai PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "atm": "Bankomāts",
+  "bank": "bankā"
+ },
+ "filters": {
+  "in": "📥 Iemaksa",
+  "eur": "💶 Eiro",
+  "wc": "♿ Pieejams"
+ }
+}

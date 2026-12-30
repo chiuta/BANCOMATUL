@@ -1,0 +1,56 @@
+{
+ "tagline": "l-eqreb ATM",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Post",
+  "brand": "Marka",
+  "operator": "Operatur",
+  "cash_in": "Depożitu ta’ flus kontanti",
+  "currency:EUR": "Ewro",
+  "opening_hours": "Ħinijiet",
+  "wheelchair": "Aċċess bis-siġġu tar-roti"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "nocash": "💸 Bla flus",
+  "broken": "⛔ Mhux jaħdem"
+ },
+ "landing": {
+  "headline": "Fejn nista’ niġbed il-flus?",
+  "lead": "ATMs fir-Rumanija mmarkati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "💸",
+    "Bla flus?",
+    "Irrapporta ATM vojt jew miksur b’tektika waħda."
+   ],
+   [
+    "📥",
+    "Filtri",
+    "Depożitu, ewro, aċċess bis-siġġu tar-roti, fejn immarkat."
+   ]
+  ],
+  "faq": [
+   [
+    "X’miżata se nħallas?",
+    "L-app ma tafx. Staqsi lill-bank tiegħek u aqra l-iskrin tal-ATM."
+   ],
+   [
+    "L-app titlob data tal-kard?",
+    "Le. Qatt iddaħħal hawn data tal-kard jew PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "atm": "ATM",
+  "bank": "f’bank"
+ },
+ "filters": {
+  "in": "📥 Depożitu",
+  "eur": "💶 Ewro",
+  "wc": "♿ Aċċessibbli"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "an t-uathmheaisín bainc is gaire",
+ "singular": "Uathmheaisín bainc",
+ "fields": {
+  "amenity": "Suíomh",
+  "brand": "Branda",
+  "operator": "Oibreoir",
+  "cash_in": "Lóisteáil airgid thirim",
+  "currency:EUR": "Euro",
+  "opening_hours": "Uaireanta",
+  "wheelchair": "Rochtain do chathaoir rothaí"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "nocash": "💸 Gan airgead",
+  "broken": "⛔ As ord"
+ },
+ "landing": {
+  "headline": "Cá bhfaighidh mé airgead tirim?",
+  "lead": "Uathmheaisíní bainc sa Rómáin ó OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "💸",
+    "Gan airgead ann?",
+    "Tuairiscigh meaisín folamh nó briste le tapáil amháin."
+   ],
+   [
+    "📥",
+    "Scagairí",
+    "Lóisteáil, euro, rochtain do chathaoir rothaí, áit a bhfuil siad marcáilte."
+   ]
+  ],
+  "faq": [
+   [
+    "Cén táille a íocfaidh mé?",
+    "Níl a fhios ag an aip. Fiafraigh de do bhanc agus léigh scáileán an mheaisín."
+   ],
+   [
+    "An iarrann an aip sonraí cárta?",
+    "Ní iarrann. Ná cuir isteach sonraí cárta ná UAP anseo riamh."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "atm": "Uathmheaisín bainc",
+  "bank": "ag banc"
+ },
+ "filters": {
+  "in": "📥 Lóisteáil",
+  "eur": "💶 Euro",
+  "wc": "♿ Inrochtana"
+ }
+}

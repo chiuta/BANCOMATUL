@@ -1,0 +1,56 @@
+{
+ "tagline": "najbližji bankomat",
+ "singular": "Bankomat",
+ "fields": {
+  "amenity": "Lokacija",
+  "brand": "Znamka",
+  "operator": "Upravljavec",
+  "cash_in": "Polog gotovine",
+  "currency:EUR": "Evro",
+  "opening_hours": "Delovni čas",
+  "wheelchair": "Dostop z vozičkom"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "nocash": "💸 Brez gotovine",
+  "broken": "⛔ Ne deluje"
+ },
+ "landing": {
+  "headline": "Kje dobim gotovino?",
+  "lead": "Bankomati v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "💸",
+    "Ni denarja?",
+    "Z enim dotikom sporočite prazen ali pokvarjen bankomat."
+   ],
+   [
+    "📥",
+    "Filtri",
+    "Polog, evro, dostop z vozičkom, kjer je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Kakšno provizijo bom plačal?",
+    "Aplikacija tega ne ve. Vprašajte banko in preberite zaslon bankomata."
+   ],
+   [
+    "Ali aplikacija zahteva podatke kartice?",
+    "Ne. Sem nikoli ne vnašajte podatkov kartice ali PIN."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "atm": "Bankomat",
+  "bank": "v banki"
+ },
+ "filters": {
+  "in": "📥 Polog",
+  "eur": "💶 Evro",
+  "wc": "♿ Dostopno"
+ }
+}

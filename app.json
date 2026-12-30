@@ -7,7 +7,7 @@
   "color": "#0a2a66",
   "data": "https://chiuta.ro/vatra-date/bancomatul/",
   "tag": "vatra-bancomatul",
-  "version": "0.10.1",
+  "version": "0.11.0",
   "fields": {
     "amenity": "Amplasare",
     "brand": "Rețea",

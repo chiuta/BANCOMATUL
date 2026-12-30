@@ -1,0 +1,56 @@
+{
+ "tagline": "den nærmeste pengeautomat",
+ "singular": "Pengeautomat",
+ "fields": {
+  "amenity": "Beliggenhed",
+  "brand": "Mærke",
+  "operator": "Operatør",
+  "cash_in": "Indsætning af kontanter",
+  "currency:EUR": "Euro",
+  "opening_hours": "Åbningstider",
+  "wheelchair": "Kørestolsadgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "nocash": "💸 Ingen kontanter",
+  "broken": "⛔ Ude af drift"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg hæve kontanter?",
+  "lead": "Pengeautomater i Rumænien registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "💸",
+    "Ingen kontanter?",
+    "Indberet en tom eller defekt automat med ét tryk."
+   ],
+   [
+    "📥",
+    "Filtre",
+    "Kontantindsætning, euro, kørestolsadgang, hvor det er registreret."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvilket gebyr skal jeg betale?",
+    "Det ved appen ikke. Spørg din bank, og læs automatens skærm."
+   ],
+   [
+    "Beder appen om kortoplysninger?",
+    "Nej. Indtast aldrig kortoplysninger eller pinkode her."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "atm": "Pengeautomat",
+  "bank": "i en bank"
+ },
+ "filters": {
+  "in": "📥 Indsætning",
+  "eur": "💶 Euro",
+  "wc": "♿ Tilgængelig"
+ }
+}

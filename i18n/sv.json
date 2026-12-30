@@ -1,0 +1,56 @@
+{
+ "tagline": "närmaste uttagsautomat",
+ "singular": "Uttagsautomat",
+ "fields": {
+  "amenity": "Läge",
+  "brand": "Varumärke",
+  "operator": "Operatör",
+  "cash_in": "Insättning av kontanter",
+  "currency:EUR": "Euro",
+  "opening_hours": "Öppettider",
+  "wheelchair": "Rullstolsanpassat"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "nocash": "💸 Slut på pengar",
+  "broken": "⛔ Ur funktion"
+ },
+ "landing": {
+  "headline": "Var kan jag ta ut pengar?",
+  "lead": "Uttagsautomater i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "💸",
+    "Slut på pengar?",
+    "Rapportera en tom eller trasig automat med ett tryck."
+   ],
+   [
+    "📥",
+    "Filter",
+    "Insättning, euro, rullstolstillgång, där det är angivet."
+   ]
+  ],
+  "faq": [
+   [
+    "Vilken avgift betalar jag?",
+    "Det vet inte appen. Fråga din bank och läs på automatens skärm."
+   ],
+   [
+    "Ber appen om kortuppgifter?",
+    "Nej. Ange aldrig kortuppgifter eller PIN här."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "atm": "Uttagsautomat",
+  "bank": "på en bank"
+ },
+ "filters": {
+  "in": "📥 Insättning",
+  "eur": "💶 Euro",
+  "wc": "♿ Tillgänglig"
+ }
+}

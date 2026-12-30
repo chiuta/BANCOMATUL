@@ -1,0 +1,56 @@
+{
+ "tagline": "de dichtstbijzijnde geldautomaat",
+ "singular": "Geldautomaat",
+ "fields": {
+  "amenity": "Locatie",
+  "brand": "Merk",
+  "operator": "Exploitant",
+  "cash_in": "Geld storten",
+  "currency:EUR": "Euro",
+  "opening_hours": "Openingstijden",
+  "wheelchair": "Rolstoeltoegang"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "nocash": "💸 Geen geld meer",
+  "broken": "⛔ Buiten gebruik"
+ },
+ "landing": {
+  "headline": "Waar kan ik geld opnemen?",
+  "lead": "Geldautomaten in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "💸",
+    "Geen geld meer?",
+    "Meld een lege of kapotte automaat met één tik."
+   ],
+   [
+    "📥",
+    "Filters",
+    "Geld storten, euro, rolstoeltoegang, waar vastgelegd."
+   ]
+  ],
+  "faq": [
+   [
+    "Welke kosten betaal ik?",
+    "Dat weet de app niet. Vraag je bank en lees het scherm van de automaat."
+   ],
+   [
+    "Vraagt de app om kaartgegevens?",
+    "Nee. Vul hier nooit kaartgegevens of een pincode in."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "atm": "Geldautomaat",
+  "bank": "bij een bank"
+ },
+ "filters": {
+  "in": "📥 Storten",
+  "eur": "💶 Euro",
+  "wc": "♿ Toegankelijk"
+ }
+}

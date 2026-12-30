@@ -1,0 +1,56 @@
+{
+ "tagline": "lähin pankkiautomaatti",
+ "singular": "Pankkiautomaatti",
+ "fields": {
+  "amenity": "Sijainti",
+  "brand": "Merkki",
+  "operator": "Ylläpitäjä",
+  "cash_in": "Käteistalletus",
+  "currency:EUR": "Euro",
+  "opening_hours": "Aukioloajat",
+  "wheelchair": "Esteetön pyörätuolilla"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "nocash": "💸 Käteinen loppu",
+  "broken": "⛔ Epäkunnossa"
+ },
+ "landing": {
+  "headline": "Mistä saa käteistä?",
+  "lead": "Romanian pankkiautomaatit OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "💸",
+    "Raha loppu?",
+    "Ilmoita tyhjästä tai rikkinäisestä automaatista yhdellä napautuksella."
+   ],
+   [
+    "📥",
+    "Suodattimet",
+    "Talletus, euro ja esteettömyys, jos merkitty."
+   ]
+  ],
+  "faq": [
+   [
+    "Minkä maksun maksan?",
+    "Sovellus ei tiedä. Kysy pankistasi ja lue automaatin näyttö."
+   ],
+   [
+    "Pyytääkö sovellus korttitietoja?",
+    "Ei. Älä koskaan syötä tänne korttitietoja tai PIN-koodia."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "atm": "Pankkiautomaatti",
+  "bank": "pankissa"
+ },
+ "filters": {
+  "in": "📥 Talletus",
+  "eur": "💶 Euro",
+  "wc": "♿ Esteetön"
+ }
+}
