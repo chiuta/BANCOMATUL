@@ -1,0 +1,56 @@
+{
+ "tagline": "ATM iliyo karibu",
+ "singular": "ATM",
+ "fields": {
+  "amenity": "Mahali",
+  "brand": "Chapa",
+  "operator": "Mwendeshaji",
+  "cash_in": "Kuweka pesa",
+  "currency:EUR": "Euro",
+  "opening_hours": "Saa za kazi",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu"
+ },
+ "reports": {
+  "ok": "✅ Inafanya kazi",
+  "nocash": "💸 Pesa zimeisha",
+  "broken": "⛔ Imeharibika"
+ },
+ "landing": {
+  "headline": "Ninaweza kutoa pesa wapi?",
+  "lead": "ATM nchini Romania zilizowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "💸",
+    "Pesa zimeisha?",
+    "Ripoti ATM tupu au iliyoharibika kwa mguso mmoja."
+   ],
+   [
+    "📥",
+    "Vichujio",
+    "Kuweka pesa, euro, ufikiaji wa kiti cha magurudumu, pale vilipowekwa."
+   ]
+  ],
+  "faq": [
+   [
+    "Nitalipa ada gani?",
+    "Programu haijui. Uliza benki yako na usome skrini ya ATM."
+   ],
+   [
+    "Je, programu inaomba data ya kadi?",
+    "Hapana. Kamwe usiingize data ya kadi wala PIN hapa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "atm": "ATM",
+  "bank": "benkini"
+ },
+ "filters": {
+  "in": "📥 Kuweka",
+  "eur": "💶 Euro",
+  "wc": "♿ Inafikika"
+ }
+}
